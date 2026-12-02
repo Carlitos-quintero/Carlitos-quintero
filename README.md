@@ -24,19 +24,16 @@
 <h2 align="left" font-weight="bold">About me</h2>  
 <br><br>
 <p>
-Soy Carlos Andrés Quintero Becerra, desarrollador apasionado por construir soluciones digitales que combinan funcionalidad, diseño y rendimiento. Disfruto transformar ideas en productos útiles, con un enfoque en la calidad del código y la experiencia del usuario.
+¡Hola! Soy Carlos Andrés Quintero Becerra, desarrollador de software apasionado por la tecnología y la creación de soluciones digitales.
+
+Me enfoco en el desarrollo de aplicaciones web Full Stack, trabajando con tecnologías como JavaScript, TypeScript, React, Node.js y bases de datos.
+
+También me interesa la inteligencia artificial, especialmente la integración de agentes inteligentes y sistemas multiagente para automatizar procesos y mejorar la experiencia de los usuarios.
+
+Me caracterizo por ser una persona curiosa, comprometida con el aprendizaje continuo y orientada a resolver problemas mediante la tecnología. Siempre estoy explorando nuevas herramientas y tecnologías para fortalecer mis habilidades y desarrollar soluciones innovadoras.
+	
 </p>
 
-<p>
-Cuento con formación en Programación de Software en el Politécnico PIO, donde completé mis prácticas aplicando un stack que incluye JavaScript, TypeScript, Node.js, React, MongoDB, PostgreSQL y otras tecnologías. Mi experiencia abarca desde el desarrollo frontend y backend, hasta la implementación de bases de datos y la integración de APIs.
-</p>
-<img align="right" alt="Coding" width="400" src="https://github.com/supravatm/supravatm/blob/main/src/code.gif">
-<p>
-	He participado en proyectos que van desde sistemas de logística y automatización de procesos, hasta plataformas web para marketing y gestión empresarial. Esta trayectoria me ha permitido fortalecer mis habilidades de análisis, resolución de problemas y trabajo en equipo, manteniendo siempre una mentalidad de mejora continua.
-</p>
-<p>
- Mi meta es seguir creciendo como profesional, contribuyendo a proyectos que no solo cumplan con los objetivos, sino que generen un impacto positivo y real en quienes los usan.
-</p>
 
 
 <h2 font-weight="bold"><picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Front_End.gif?raw=true" width = 50px>  </picture>𝐒𝐤𝐢𝐥𝐥 𝐒𝐞𝐭</h2>
@@ -81,28 +78,28 @@ Cuento con formación en Programación de Software en el Politécnico PIO, donde
      <td><img src="https://skillicons.dev/icons?i=mysql" width="50"><br><p>Mysql</p></td>
   </tr>
 </table>  
-### ORM / ODM
+<h3># ORM / ODM</h3>
 <table>
   <tr align="center">
       <td><img src="https://skillicons.dev/icons?i=sequelize" width="50"><br><p>Sequelize (ORM)</p></td>
 	  <td><img src="https://asset.jarombek.com/logos/mongoose.png" width="50"><br><p>Mongoose (ODM)</p></td>
   </tr>
 </table> 
-### Backend as a Service (BaaS)
+<h3># Backend as a Service (BaaS)</h3>
 <table>
   <tr align="center">
      <td><img src="https://skillicons.dev/icons?i=supabase" width="50"><br><p>Supabase</p></td>
   </tr>
 </table>
 
-### Cloud Servers
+<h3># Cloud Servers</h3>
 <table>
   <tr align="center">
 	 <td><img src="https://skillicons.dev/icons?i=cloudflare" width="50"><br><p>Cloudflare</p></td>
 	 <td><img src="https://getdeploying.com/static/img/logos/hostinger.30aa448b7a04.png" width="50"><br><p>Hostinger VPS</p></td>
   </tr>
 </table>
-### 🧪 Testing Tools
+<h3># 🧪 Testing Tools</h3>
 
 ##### 🔹 Unit & Integration Testing
 <table>
