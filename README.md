@@ -122,6 +122,7 @@ Cuento con formación en Programación de Software en el Politécnico PIO, donde
     <td width="1100" valign="top">
       <h3 align="center">E-commerce Game V.3</h3>
         <br />
+		<p>Bienvenido a la versión 3 de E-commerce Game, una plataforma moderna full-stack para la venta de videojuegos y hardware. Esta versión incluye un sistema de administración avanzado, integración con IA para recomendaciones, y una interfaz de usuario premium.</p>
         <a target="_blank" href="https://github.com/Carlitos-quintero/Ecomerce_Game-V.3">
          <img src="https://raw.githubusercontent.com/lozadandres/Ecomerce_Game-V3/main/frontend/public/catalogo.jpeg" width="100%" height="500" alt="App"/>   
         </a>
