@@ -120,10 +120,10 @@ Cuento con formación en Programación de Software en el Politécnico PIO, donde
   
   <tr>
     <td width="1100" valign="top">
-      <h3 align="center">Ecomerce_Game</h3>
+      <h3 align="center">E-commerce Game V.3</h3>
         <br />
         <a target="_blank" href="https://github.com/Carlitos-quintero/Ecomerce_Game-V.3">
-         <img src="https://github.com/Carlitos-quintero/Ecomerce_Game-V.3/blob/main/frontend/public/Catalogo.jpeg" width="100%" height="500" alt="App"/>   
+         <img src="https://raw.githubusercontent.com/lozadandres/Ecomerce_Game-V3/main/frontend/public/catalogo.jpeg" width="100%" height="500" alt="App"/>   
         </a>
         <br />
         <p align="center">
